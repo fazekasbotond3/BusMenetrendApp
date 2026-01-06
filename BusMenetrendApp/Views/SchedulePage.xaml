@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="BusMenetrendApp.Views.SchedulePage">
+
+    <CollectionView x:Name="Routes">
+        <CollectionView.ItemTemplate>
+            <DataTemplate>
+                <Frame Margin="10" Padding="10">
+                    <VerticalStackLayout>
+                        <Label Text="{Binding RouteNumber}" FontSize="20"/>
+                        <Label Text="{Binding From}" />
+                        <Label Text="{Binding To}" />
+                        <Label Text="{Binding Time}" />
+                        <Button Text="Kedvenc"
+                                Clicked="OnFavoriteClicked"/>
+                    </VerticalStackLayout>
+                </Frame>
+            </DataTemplate>
+        </CollectionView.ItemTemplate>
+    </CollectionView>
+
+</ContentPage>
